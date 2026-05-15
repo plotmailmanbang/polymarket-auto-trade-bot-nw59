@@ -1,4 +1,4 @@
-# 
+# smart Polymarket Trading Bot | API-integration + portfolio-optimization is the best Polymarket trading-bot, featuring API-integration and portfolio-optimization. Smart, fast, and
 
 
 
